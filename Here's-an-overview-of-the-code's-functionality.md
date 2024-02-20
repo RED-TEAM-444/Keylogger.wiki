@@ -8,7 +8,7 @@ This code is a basic keylogger implemented in C++. It records keystrokes and wri
 
 3. **main function:**
 
-It sets up the necessary variables and objects.
+* It sets up the necessary variables and objects.
 * If **enableKeylogger** is **true**, it opens the log file and starts the keylogger thread.
 * It waits for user input to exit the program **(std::cin >> userInput)**.
 * Once the user inputs a character, it closes the log file and exits.
