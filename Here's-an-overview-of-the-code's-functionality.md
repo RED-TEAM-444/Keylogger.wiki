@@ -1,6 +1,6 @@
 This code is a basic keylogger implemented in C++. It records keystrokes and writes them to a log file. Additionally, it encrypts the keystrokes before writing them to the log file using a simple XOR encryption algorithm with a predefined encryption key.
 
-**### code's functionality:**
+**code's functionality:**
 
 1. **encrypt** **and decrypt functions**: These functions implement a simple XOR encryption and decryption algorithm. Each character of the plaintext/ciphertext is XORed with a corresponding character of the encryption key.
 
